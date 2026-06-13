@@ -1,6 +1,6 @@
 # SupportOps AI Agent
 
-A local demo / portfolio project for AI-assisted support operations.
+A local demo project for AI-assisted support operations.
 
 SupportOps AI Agent connects a Telegram support bot to a Python FastAPI backend through an n8n automation workflow. The backend uses Retrieval-Augmented Generation (RAG) over a controlled local Markdown knowledge base, stores embeddings in a local ChromaDB vector database, calls OpenRouter for chat and embeddings, and returns support metadata that n8n can use for Telegram replies, Google Sheets logging, and escalation ticket creation.
 
@@ -46,6 +46,7 @@ n8n Decision Logic
 All Messages → Google Sheets Conversation Logs
 ```
 
+
 ## Tech Stack
 
 * **Python**
@@ -57,6 +58,32 @@ All Messages → Google Sheets Conversation Logs
 * **Google Sheets**
 * **Markdown knowledge base**
 * **pytest**
+
+## Screenshots
+
+### FastAPI Docs
+
+![FastAPI Docs](./screenshots/01_fastapi_docs.png)
+
+### n8n Workflow
+
+![n8n Workflow](./screenshots/02_n8n_workflow_canvas.png)
+
+### Telegram Normal Answer
+
+![Telegram Normal Answer](./screenshots/03_telegram_normal_answer.png)
+
+### Telegram Escalation Ticket
+
+![Telegram Escalation Ticket](./screenshots/04_telegram_escalation_ticket.png)
+
+### Google Sheets Logs
+
+![Google Sheets Logs](./screenshots/05_google_sheets_conversation_logs.png)
+
+### Google Sheets Tickets
+
+![Google Sheets Tickets](./screenshots/06_google_sheets_tickets.png)
 
 ## Project Structure
 
@@ -418,32 +445,6 @@ python run_ingest.py
 * Add CI for linting and tests.
 * Add observability for workflow failures.
 * Add a proper persistent ticket database if the project grows beyond demo scope.
-
-## Screenshots
-
-### FastAPI Docs
-
-![FastAPI Docs](./screenshots/01_fastapi_docs.png)
-
-### n8n Workflow
-
-![n8n Workflow](./screenshots/02_n8n_workflow_canvas.png)
-
-### Telegram Normal Answer
-
-![Telegram Normal Answer](./screenshots/03_telegram_normal_answer.png)
-
-### Telegram Escalation Ticket
-
-![Telegram Escalation Ticket](./screenshots/04_telegram_escalation_ticket.png)
-
-### Google Sheets Logs
-
-![Google Sheets Logs](./screenshots/05_google_sheets_conversation_logs.png)
-
-### Google Sheets Tickets
-
-![Google Sheets Tickets](./screenshots/06_google_sheets_tickets.png)
 
 
 ## About this...
