@@ -423,27 +423,27 @@ python run_ingest.py
 
 ### FastAPI Docs
 
-![FastAPI Docs](./screenshots/01_fastapi_docs.png.png)
+![FastAPI Docs](./screenshots/01_fastapi_docs.png)
 
 ### n8n Workflow
 
-![n8n Workflow](./screenshots/02_n8n_workflow_canvas.png.png)
+![n8n Workflow](./screenshots/02_n8n_workflow_canvas.png)
 
 ### Telegram Normal Answer
 
-![Telegram Normal Answer](./screenshots/03_telegram_normal_answer.png.png)
+![Telegram Normal Answer](./screenshots/03_telegram_normal_answer.png)
 
 ### Telegram Escalation Ticket
 
-![Telegram Escalation Ticket](./screenshots/04_telegram_escalation_ticket.png.png)
+![Telegram Escalation Ticket](./screenshots/04_telegram_escalation_ticket.png)
 
 ### Google Sheets Logs
 
-![Google Sheets Logs](./screenshots/05_google_sheets_conversation_logs.png.png)
+![Google Sheets Logs](./screenshots/05_google_sheets_conversation_logs.png)
 
 ### Google Sheets Tickets
 
-![Google Sheets Tickets](./screenshots/06_google_sheets_tickets.png.png)
+![Google Sheets Tickets](./screenshots/06_google_sheets_tickets.png)
 
 
 ## About this...
