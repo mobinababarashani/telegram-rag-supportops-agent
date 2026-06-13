@@ -419,6 +419,33 @@ python run_ingest.py
 * Add observability for workflow failures.
 * Add a proper persistent ticket database if the project grows beyond demo scope.
 
-## Resume Bullet
+## Screenshots
+
+### FastAPI Docs
+
+![FastAPI Docs](./screenshots/01_fastapi_docs.png.png)
+
+### n8n Workflow
+
+![n8n Workflow](./screenshots/02_n8n_workflow_canvas.png.png)
+
+### Telegram Normal Answer
+
+![Telegram Normal Answer](./screenshots/03_telegram_normal_answer.png.png)
+
+### Telegram Escalation Ticket
+
+![Telegram Escalation Ticket](./screenshots/04_telegram_escalation_ticket.png.png)
+
+### Google Sheets Logs
+
+![Google Sheets Logs](./screenshots/05_google_sheets_conversation_logs.png.png)
+
+### Google Sheets Tickets
+
+![Google Sheets Tickets](./screenshots/06_google_sheets_tickets.png.png)
+
+
+## About this...
 
 Built a RAG-powered support automation pipeline integrating Telegram, n8n, FastAPI, ChromaDB, OpenRouter APIs, and Google Sheets to answer customer queries from a controlled knowledge base, escalate low-confidence or policy-required cases, generate ticket IDs, and log operational support data.
